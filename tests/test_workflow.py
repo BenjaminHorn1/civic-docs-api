@@ -3,7 +3,6 @@ from fastapi.testclient import TestClient
 from tests.conftest import actor_headers
 from tests.test_applications import create_application
 
-
 DOCUMENT_PAYLOAD = {
     "original_name": "enrollment-certificate.pdf",
     "document_type": "enrollment_certificate",

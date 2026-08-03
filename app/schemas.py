@@ -1,14 +1,14 @@
 """Validated API input and output contracts."""
 
 from datetime import datetime
-from enum import Enum
+from enum import StrEnum
 
 from pydantic import BaseModel, ConfigDict, Field, field_validator, model_validator
 
 from app.models import ApplicationStatus
 
 
-class Role(str, Enum):
+class Role(StrEnum):
     STUDENT = "student"
     REVIEWER = "reviewer"
     ADMIN = "admin"
